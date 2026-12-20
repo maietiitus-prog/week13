@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Maie Tiitus – CV</title>
+    <title>CV</title>
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 </head>
@@ -22,14 +22,18 @@
             </div>
 
             <div class="name-block">
-                <h1>Maie<br>Tiitus</h1>
+                <h1>
+                    <span id="fName"></span><br>
+                    <span id="lName"></span>
+                </h1>
                 <p><strong>Raamatupidaja</strong></p>
+                <p>Vanus: <span id="age"></span></p>
             </div>
 
             <div class="contact">
                 <p><i class="fa-solid fa-location-arrow"></i> Kungla 6 Rakvere, Eesti</p>
                 <p><i class="fa-solid fa-phone"></i> +372 55 845 965</p>
-                <p><i class="fa-solid fa-envelope"></i> maie.tiitus@gmail.ee</p>
+                <p><i class="fa-solid fa-envelope"></i> <span id="email"></span></p>
             </div>
 
         </header>
@@ -126,7 +130,7 @@
                 <li>Vastutustunne ja usaldusväärsus</li>
                 <li>Hea organiseerimisvõime</li>
                 <li>Iseseisvus ja algatusvõime</li>
-                <li>Kohusetundlikkus ja järjepidavus</li>
+                <li>Kohusetundlikkus ja järjepidevus</li>
             </ul>
 
         </section>
@@ -135,6 +139,7 @@
 </div>
 
 <script src="app.js"></script>
+<script src="profile.js"></script>
 
 </body>
 </html>
